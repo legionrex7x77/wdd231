@@ -1,0 +1,20 @@
+@media screen and (min-width: 641px) and (max-width: 1024px) {
+  .discover-grid {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-areas:
+      "area1 area2"
+      "area3 area2"
+      "area4 area5"
+      "area6 area5"
+      "area7 area8";
+  }
+
+  .discover-card figure img {
+    transition: transform 0.3s ease, filter 0.3s ease;
+  }
+
+  .discover-card figure img:hover {
+    transform: scale(1.04);
+    filter: contrast(1.08) saturate(1.12);
+  }
+}

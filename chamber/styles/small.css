@@ -559,3 +559,100 @@ footer {
   gap: 1.5rem;
   text-align: center;
 }
+
+/* W05 Discover Page — Small Viewport Named Grid Areas */
+.visit-banner {
+  margin-top: 0.75rem;
+  padding: 0.65rem 0.9rem;
+  background-color: #eef4f8;
+  border-left: 4px solid var(--primary-color);
+  border-radius: 4px;
+  font-weight: 600;
+  color: var(--primary-color);
+}
+
+.discover-grid {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: 1fr;
+  grid-template-areas:
+    "area1"
+    "area2"
+    "area3"
+    "area4"
+    "area5"
+    "area6"
+    "area7"
+    "area8";
+}
+
+.card-area-1 { grid-area: area1; }
+.card-area-2 { grid-area: area2; }
+.card-area-3 { grid-area: area3; }
+.card-area-4 { grid-area: area4; }
+.card-area-5 { grid-area: area5; }
+.card-area-6 { grid-area: area6; }
+.card-area-7 { grid-area: area7; }
+.card-area-8 { grid-area: area8; }
+
+.discover-card {
+  background-color: var(--card-bg);
+  border: 1px solid #d0d7de;
+  border-radius: 8px;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.discover-card h2 {
+  font-size: 1.15rem;
+  color: var(--primary-color);
+}
+
+.discover-card figure {
+  margin: 0;
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+.discover-card figure img {
+  display: block;
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  margin: 0 auto;
+}
+
+.discover-card address {
+  font-style: normal;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--secondary-color);
+}
+
+.learn-more-btn {
+  align-self: flex-start;
+  margin-top: auto;
+  padding: 0.55rem 1rem;
+  background-color: var(--primary-color);
+  color: #ffffff;
+  font-weight: 600;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.learn-more-btn:hover,
+.learn-more-btn:focus {
+  background-color: var(--secondary-color);
+}
+
+.modal-address {
+  font-weight: 600;
+  color: var(--secondary-color);
+  margin-bottom: 0.5rem;
+}
