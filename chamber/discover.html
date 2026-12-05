@@ -6,28 +6,18 @@
   <title>Chalco Chamber of Commerce | Discover Chalco</title>
   <meta name="description" content="Explore key landmarks, commercial corridors, community spaces, and local highlights in Chalco, Estado de México.">
   <meta name="author" content="Cuitláhuac Ricardo Corona Espinoza">
-
-  <!-- Open Graph Meta Tags -->
   <meta property="og:title" content="Discover Chalco | Chalco Chamber of Commerce">
   <meta property="og:description" content="Factual guide to places of interest, commerce, and community life in Chalco, Estado de México.">
   <meta property="og:image" content="https://legionrex7x77.github.io/wdd231/chamber/images/hero_chalco.jpg">
   <meta property="og:url" content="https://legionrex7x77.github.io/wdd231/chamber/discover.html">
-
-  <!-- Favicon -->
   <link rel="icon" href="favicon.ico">
-
-  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
-
-  <!-- CSS Files -->
   <link rel="stylesheet" href="styles/normalize.css">
   <link rel="stylesheet" href="styles/small.css">
   <link rel="stylesheet" href="styles/medium.css">
   <link rel="stylesheet" href="styles/larger.css">
-
-  <!-- JavaScript Files -->
   <script src="scripts/main.js" defer></script>
   <script type="module" src="scripts/discover.js"></script>
 </head>
@@ -37,8 +27,8 @@
       <img src="images/logo-chalco.png" alt="Chalco Chamber of Commerce Logo" width="50" height="50">
       <span>Chalco Chamber of Commerce</span>
     </div>
-    <button id="menu-button" aria-label="Toggle Navigation Menu">☰</button>
-    <nav id="primary-nav">
+    <button id="menu-button" type="button" aria-label="Toggle Navigation Menu">☰</button>
+    <nav id="primary-nav" aria-label="Primary Navigation">
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="discover.html" class="active">Discover</a></li>
@@ -60,9 +50,7 @@
       <p id="visit-message" class="visit-banner" role="status" aria-live="polite"></p>
     </section>
 
-    <section id="discover-gallery" class="discover-grid" aria-label="Places of Interest in Chalco">
-      <!-- 8 cards dynamically rendered from data/discover.mjs -->
-    </section>
+    <section id="discover-gallery" class="discover-grid" aria-label="Places of Interest in Chalco"></section>
 
     <dialog id="discover-modal" class="benefit-modal">
       <h2 id="modal-place-title"></h2>

@@ -45,8 +45,8 @@ export const discoverItems = [
     details: 'One of the highest-visibility business corridors in Chalco for retail, services, and local brand awareness.'
   },
   {
-    id: 'zona-lacustre-tlahuac-chalco',
-    name: 'Entorno Lacustre y Agrícola del Valle de Chalco-Chalco',
+    id: 'zona-lacustre-chalco',
+    name: 'Entorno Lacustre y Agrícola del Valle de Chalco',
     address: 'Carretera Chalco–Tláhuac Km 4, 56600 Chalco, Edo. de Méx.',
     description: 'Fertile valley lands and regional routes linking Chalco’s agricultural traditions with growing residential and logistics activity.',
     photo: 'images/disc-laguna.webp',
