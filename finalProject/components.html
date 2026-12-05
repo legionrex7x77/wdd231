@@ -3,21 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Chalco Solar Lab | Components</title>
-  <meta name="description" content="Compare solar panels, MPPT controllers, inverters, and LiFePO4 battery hardware.">
+  <title>Chalco Solar Lab | Off-Grid Components</title>
+  <meta name="description" content="Browse and filter monocrystalline panels, MPPT controllers, inverters, and LiFePO4 batteries.">
   <meta name="author" content="Cuitláhuac Ricardo Corona Espinoza">
-
   <link rel="icon" href="images/favicon.ico">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
-
   <link rel="stylesheet" href="styles/normalize.css">
   <link rel="stylesheet" href="styles/small.css">
   <link rel="stylesheet" href="styles/larger.css">
-
   <script src="scripts/main.js" defer></script>
-  <script src="scripts/components.js" defer></script>
+  <script type="module" src="scripts/components.js"></script>
 </head>
 <body>
   <header class="site-header">
@@ -27,9 +24,8 @@
       <nav id="primary-nav" aria-label="Primary Navigation">
         <ul>
           <li><a href="index.html">Home</a></li>
-          <li><a href="calculator.html">Sizing Calculator</a></li>
+          <li><a href="calculator.html">Calculator</a></li>
           <li><a href="components.html" class="active">Components</a></li>
-          <li><a href="attributions.html">Attributions</a></li>
         </ul>
       </nav>
     </div>
@@ -44,6 +40,7 @@
       <button type="button" class="filter-btn" data-category="controllers">MPPT</button>
       <button type="button" class="filter-btn" data-category="batteries">Batteries</button>
       <button type="button" class="filter-btn" data-category="inverters">Inverters</button>
+      <button type="button" class="filter-btn" data-category="protection">Protection</button>
     </div>
 
     <div id="components-grid" class="cards-grid"></div>
@@ -53,7 +50,7 @@
     <div class="footer-inner">
       <p>© <span id="currentyear"></span> Chalco Solar Lab | Cuitláhuac Ricardo Corona Espinoza</p>
       <p id="lastModified"></p>
-      <p><a href="attributions.html">Sources & Attributions</a></p>
+      <p><a href="attributions.html">Attributions</a> | <a href="#video-link">Demo Video</a></p>
     </div>
   </footer>
 </body>

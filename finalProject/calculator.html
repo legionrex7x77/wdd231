@@ -3,21 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Chalco Solar Lab | Sizing Calculator</title>
-  <meta name="description" content="Calculate daily watt-hours, LiFePO4 battery capacity, and recommended solar array wattage for off-grid setups.">
+  <title>Chalco Solar Lab | Off-Grid Calculator</title>
+  <meta name="description" content="Calculate daily watt-hours, battery bank capacity, and solar array wattage for off-grid systems.">
   <meta name="author" content="Cuitláhuac Ricardo Corona Espinoza">
-
   <link rel="icon" href="images/favicon.ico">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
-
   <link rel="stylesheet" href="styles/normalize.css">
   <link rel="stylesheet" href="styles/small.css">
   <link rel="stylesheet" href="styles/larger.css">
-
   <script src="scripts/main.js" defer></script>
-  <script src="scripts/calculator.js" defer></script>
+  <script type="module" src="scripts/calculator.js"></script>
 </head>
 <body>
   <header class="site-header">
@@ -27,9 +24,8 @@
       <nav id="primary-nav" aria-label="Primary Navigation">
         <ul>
           <li><a href="index.html">Home</a></li>
-          <li><a href="calculator.html" class="active">Sizing Calculator</a></li>
+          <li><a href="calculator.html" class="active">Calculator</a></li>
           <li><a href="components.html">Components</a></li>
-          <li><a href="attributions.html">Attributions</a></li>
         </ul>
       </nav>
     </div>
@@ -39,8 +35,13 @@
     <h1>Off-Grid System Sizing Calculator</h1>
 
     <div class="calc-layout">
-      <form id="sizing-form" class="card calc-form">
+      <form method="get" action="calc-result.html" id="sizing-form" class="card calc-form">
         <h2>System Parameters</h2>
+
+        <label>
+          Setup Name / Location *
+          <input type="text" id="setup-name" name="setupName" required placeholder="e.g., Chalco Workshop">
+        </label>
 
         <label>
           Total Daily Load (Wh/day) *
@@ -66,14 +67,18 @@
           <input type="number" id="autonomy-days" name="autonomyDays" min="1" max="7" step="1" value="1" required>
         </label>
 
-        <button type="submit" class="cta-button">Calculate & Save</button>
+        <button type="submit" class="cta-button">Calculate & View Summary</button>
       </form>
 
-      <section id="results-panel" class="card" aria-live="polite">
-        <h2>Estimated Requirements</h2>
-        <p id="calc-summary">Enter your daily watt-hours and click Calculate & Save.</p>
-        <ul id="calc-metrics" class="metrics-list"></ul>
-      </section>
+      <aside class="card">
+        <h2>Sizing Guidelines & Saved State</h2>
+        <p id="saved-calc-preview">Submit the form to generate a full breakdown and store your parameters in Local Storage.</p>
+        <ul class="metrics-list">
+          <li><strong>Depth of Discharge:</strong> Calculated at 80% usable capacity for LiFePO4 battery banks.</li>
+          <li><strong>System Derating:</strong> Accounts for 78% real-world PV, wiring, and MPPT conversion efficiency.</li>
+          <li><strong>Voltage Selection:</strong> Use 24V or 48V for arrays above 1,200W to keep charge controller current manageable.</li>
+        </ul>
+      </aside>
     </div>
   </main>
 
@@ -81,7 +86,7 @@
     <div class="footer-inner">
       <p>© <span id="currentyear"></span> Chalco Solar Lab | Cuitláhuac Ricardo Corona Espinoza</p>
       <p id="lastModified"></p>
-      <p><a href="attributions.html">Sources & Attributions</a></p>
+      <p><a href="attributions.html">Attributions</a> | <a href="#video-link">Demo Video</a></p>
     </div>
   </footer>
 </body>

@@ -36,7 +36,7 @@ if (savedStatusEl) {
   if (savedRaw) {
     try {
       const saved = JSON.parse(savedRaw);
-      savedStatusEl.textContent = `Last saved: ${saved.dailyWh} Wh/day at ${saved.systemVoltage}V (${saved.recommendedSolarWatts}W solar).`;
+      savedStatusEl.textContent = `Last saved (${saved.setupName || 'Custom'}): ${saved.dailyWh} Wh/day at ${saved.systemVoltage}V (${saved.recommendedSolarWatts}W solar).`;
     } catch {
       savedStatusEl.textContent = 'Saved calculation found.';
     }

@@ -44,13 +44,12 @@ h2 {
   flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
-  position: relative;
 }
 
 .brand {
   font-family: 'Montserrat', sans-serif;
   font-weight: 700;
-  font-size: 1.15rem;
+  font-size: 1.2rem;
   color: var(--surface-color);
   text-decoration: none;
 }
@@ -60,7 +59,7 @@ h2 {
   border: 1px solid var(--surface-color);
   color: var(--surface-color);
   font-size: 1.4rem;
-  padding: 0.25rem 0.6rem;
+  padding: 0.25rem 0.65rem;
   border-radius: 4px;
   cursor: pointer;
 }
@@ -84,10 +83,11 @@ h2 {
 
 #primary-nav a {
   display: block;
-  padding: 0.65rem 0.85rem;
+  padding: 0.65rem 0.9rem;
   color: var(--surface-color);
   text-decoration: none;
   border-radius: 4px;
+  font-weight: 600;
 }
 
 #primary-nav a:hover,
@@ -107,22 +107,21 @@ main > h1 {
 }
 
 .hero {
-  position: relative;
   border-radius: 8px;
   overflow: hidden;
   margin-bottom: 1.75rem;
+  background-color: var(--primary-color);
+  color: var(--surface-color);
 }
 
 .hero img {
   display: block;
   width: 100%;
-  height: 320px;
+  height: 300px;
   object-fit: cover;
 }
 
 .hero-content {
-  background-color: var(--primary-color);
-  color: var(--surface-color);
   padding: 1.5rem;
 }
 
@@ -176,7 +175,7 @@ main > h1 {
 
 .card h2 {
   font-size: 1.2rem;
-  margin-bottom: 0.5rem;
+  margin-bottom: 0.6rem;
 }
 
 .status-note {
@@ -204,6 +203,8 @@ main > h1 {
   border: 1px solid var(--border-color);
   border-radius: 4px;
   font-size: 1rem;
+  color: var(--text-color);
+  background-color: var(--surface-color);
 }
 
 .metrics-list {
@@ -211,7 +212,23 @@ main > h1 {
   padding-left: 1.25rem;
   display: flex;
   flex-direction: column;
-  gap: 0.4rem;
+  gap: 0.45rem;
+}
+
+.summary-dl {
+  margin-top: 0.75rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.35rem;
+}
+
+.summary-dl dt {
+  font-weight: 700;
+  color: var(--primary-color);
+}
+
+.summary-dl dd {
+  margin-bottom: 0.65rem;
 }
 
 .filter-bar {
@@ -241,6 +258,10 @@ dialog.info-modal {
   border-radius: 8px;
   background-color: var(--surface-color);
   color: var(--text-color);
+}
+
+dialog.info-modal::backdrop {
+  background-color: rgba(15, 41, 66, 0.6);
 }
 
 dialog.info-modal h2 {

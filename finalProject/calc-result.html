@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chalco Solar Lab | Sizing Summary</title>
+  <meta name="description" content="Calculated off-grid solar array and LiFePO4 battery bank summary from submitted form parameters.">
+  <meta name="author" content="Cuitláhuac Ricardo Corona Espinoza">
+  <link rel="icon" href="images/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/normalize.css">
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/larger.css">
+  <script src="scripts/main.js" defer></script>
+  <script type="module" src="scripts/result.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">Chalco Solar Lab</a>
+      <button id="menu-button" type="button" aria-label="Toggle Navigation Menu" aria-expanded="false">☰</button>
+      <nav id="primary-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="calculator.html" class="active">Calculator</a></li>
+          <li><a href="components.html">Components</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>Off-Grid Sizing Summary</h1>
+
+    <div class="calc-layout">
+      <section class="card" aria-live="polite">
+        <h2>Submitted Parameters</h2>
+        <dl id="submitted-params" class="summary-dl"></dl>
+      </section>
+
+      <section class="card" aria-live="polite">
+        <h2>Recommended System Specs</h2>
+        <dl id="calculated-specs" class="summary-dl"></dl>
+        <a href="calculator.html" class="secondary-btn">Recalculate</a>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>© <span id="currentyear"></span> Chalco Solar Lab | Cuitláhuac Ricardo Corona Espinoza</p>
+      <p id="lastModified"></p>
+      <p><a href="attributions.html">Attributions</a> | <a href="#video-link">Demo Video</a></p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,34 +1,122 @@
 [
   {
-    "id": "panel-mono-450",
-    "name": "450W Monocrystalline Panel",
+    "id": "panel-100w-mono",
+    "name": "100W 12V Monocrystalline Panel",
     "category": "panels",
-    "voltageSpec": "41.5V Voc",
+    "voltageSpec": "21.6V Voc / 18.0V Vmp",
+    "rating": "100W",
+    "notes": "Compact module suited for portable stations or tight roof spaces."
+  },
+  {
+    "id": "panel-200w-mono",
+    "name": "200W 12V Monocrystalline Panel",
+    "category": "panels",
+    "voltageSpec": "24.3V Voc / 20.4V Vmp",
+    "rating": "200W",
+    "notes": "Balanced output for small RV, cabin, or patio array builds."
+  },
+  {
+    "id": "panel-450w-mono",
+    "name": "450W Half-Cut Monocrystalline Panel",
+    "category": "panels",
+    "voltageSpec": "49.5V Voc / 41.5V Vmp",
     "rating": "450W",
-    "notes": "High efficiency module suited for space-constrained roof or rack mounts."
+    "notes": "High-wattage module reducing series/parallel string wiring."
+  },
+  {
+    "id": "panel-550w-bifacial",
+    "name": "550W Bifacial Solar Module",
+    "category": "panels",
+    "voltageSpec": "49.8V Voc / 41.9V Vmp",
+    "rating": "550W",
+    "notes": "Captures rear reflected light over light-colored roofs or ground mounts."
+  },
+  {
+    "id": "mppt-75-15",
+    "name": "75V / 15A MPPT Solar Controller",
+    "category": "controllers",
+    "voltageSpec": "12V / 24V Auto",
+    "rating": "15A (220W @ 12V)",
+    "notes": "Entry MPPT controller for small 12V or 24V off-grid loads."
+  },
+  {
+    "id": "mppt-100-30",
+    "name": "100V / 30A MPPT Solar Controller",
+    "category": "controllers",
+    "voltageSpec": "12V / 24V Auto",
+    "rating": "30A (440W @ 12V)",
+    "notes": "Handles moderate arrays with fast maximum power point tracking."
   },
   {
     "id": "mppt-100-50",
-    "name": "100V / 50A MPPT Controller",
+    "name": "100V / 50A MPPT Solar Controller",
     "category": "controllers",
     "voltageSpec": "12V / 24V / 48V Auto",
-    "rating": "50A Charge",
-    "notes": "Tracks maximum power point under shifting irradiance and cloud cover."
+    "rating": "50A (1400W @ 24V)",
+    "notes": "Supports multi-panel strings and higher battery bank voltages."
   },
   {
-    "id": "lifepo4-24-100",
+    "id": "mppt-150-60",
+    "name": "150V / 60A MPPT Solar Controller",
+    "category": "controllers",
+    "voltageSpec": "12V / 24V / 48V Auto",
+    "rating": "60A (3400W @ 48V)",
+    "notes": "Higher PV input voltage headroom for longer cable runs."
+  },
+  {
+    "id": "bat-12-100",
+    "name": "12V 100Ah LiFePO4 Battery",
+    "category": "batteries",
+    "voltageSpec": "12.8V Nominal (1.28 kWh)",
+    "rating": "100Ah / 100A BMS",
+    "notes": "Deep-cycle lithium iron phosphate pack for compact 12V systems."
+  },
+  {
+    "id": "bat-12-200",
+    "name": "12V 200Ah LiFePO4 Battery",
+    "category": "batteries",
+    "voltageSpec": "12.8V Nominal (2.56 kWh)",
+    "rating": "200Ah / 150A BMS",
+    "notes": "Doubles 12V energy storage with built-in low-temp and overcurrent protection."
+  },
+  {
+    "id": "bat-24-100",
     "name": "24V 100Ah LiFePO4 Battery",
     "category": "batteries",
     "voltageSpec": "25.6V Nominal (2.56 kWh)",
-    "rating": "100Ah / BMS",
-    "notes": "Deep cycle lithium iron phosphate chemistry with integrated Battery Management System."
+    "rating": "100Ah / 100A BMS",
+    "notes": "Cuts DC current in half compared to 12V for equivalent watt-hours."
   },
   {
-    "id": "inverter-3000-24",
+    "id": "bat-48-100",
+    "name": "48V 100Ah Server-Rack LiFePO4",
+    "category": "batteries",
+    "voltageSpec": "51.2V Nominal (5.12 kWh)",
+    "rating": "100Ah / 100A BMS",
+    "notes": "High-capacity bank suited for heavier household and workshop loads."
+  },
+  {
+    "id": "inv-1500-12",
+    "name": "1500W 12V Pure Sine Inverter",
+    "category": "inverters",
+    "voltageSpec": "12V DC to 120V AC",
+    "rating": "1500W Cont / 3000W Surge",
+    "notes": "Powers electronics, routers, LED lighting, and light tools."
+  },
+  {
+    "id": "inv-3000-24",
     "name": "3000W 24V Pure Sine Inverter",
     "category": "inverters",
     "voltageSpec": "24V DC to 120V/240V AC",
-    "rating": "3000W Continuous",
-    "notes": "Clean sine wave output for sensitive electronics, routers, and tools."
+    "rating": "3000W Cont / 6000W Surge",
+    "notes": "Clean sine wave output with surge margin for inductive startup loads."
+  },
+  {
+    "id": "prot-dc-breaker-100a",
+    "name": "100A DC Circuit Breaker & Busbar",
+    "category": "protection",
+    "voltageSpec": "Up to 250V DC",
+    "rating": "100A Trip",
+    "notes": "Provides safe disconnect and overcurrent protection between bank and inverter."
   }
 ]
